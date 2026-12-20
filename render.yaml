@@ -1,0 +1,12 @@
+# Optional blueprint. You can also create the service by hand in the Render dashboard.
+services:
+  - type: web
+    name: clinic-booking-api
+    runtime: docker
+    plan: free
+    autoDeploy: false        # GitHub Actions triggers the deploy (after tests pass)
+    healthCheckPath: /health
+    envVars:
+      - key: CLINIC_TZ
+        value: Africa/Nairobi
+      # Add DATABASE_URL here (or in the dashboard) to use Postgres instead of SQLite
