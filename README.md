@@ -3,8 +3,8 @@
 REST API for a small clinic: patients see a doctor's free 30-minute slots, book one, cancel it, or move it.
 Built with FastAPI, SQLAlchemy and SQLite (Postgres-ready), tested with pytest, deployed on Render through GitHub Actions.
 
-- **Live app:** `TODO: paste your Render URL here`
-- **Interactive docs:** `<live url>/docs`
+- **Live app:** https://clinic-booking-api-fyk5.onrender.com
+- **Interactive docs:** https://clinic-booking-api-fyk5.onrender.com/docs
 - **Deploy branch:** `main` (see [CI/CD](#cicd))
 
 ---
@@ -96,7 +96,7 @@ I used 409 for "the state of things conflicts with this request" and 422 for "th
 
 ## 2. API
 
-Base URL: the live app, or `http://localhost:8000` locally. Full interactive docs at `/docs`.
+Base URL: [https://clinic-booking-api-fyk5.onrender.com](https://clinic-booking-api-fyk5.onrender.com) (or `http://localhost:8000` locally). Full interactive docs at `/docs`.
 
 | Method | Path | What it does |
 |---|---|---|
